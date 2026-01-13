@@ -1,0 +1,9 @@
+{
+  "name": "@t1anarr/my-string-utils",
+  "version": "1.1.0",
+  "description": "Simple string utility functions",
+  "main": "index.js",
+  "publishConfig": {
+    "access": "public"
+  }
+}
